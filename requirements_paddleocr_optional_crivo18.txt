@@ -1,0 +1,2 @@
+paddleocr>=3
+paddlepaddle>=3

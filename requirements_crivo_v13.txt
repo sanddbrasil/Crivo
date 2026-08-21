@@ -1,0 +1,19 @@
+# Dependências estáveis verificadas em 31/07/2026.
+# Python recomendado: 3.14.6. Compatível: 3.11–3.14.
+streamlit==1.60.0
+pymupdf==1.28.0
+pymupdf4llm==1.28.0
+pymupdf-layout==1.28.0
+pdfplumber==0.11.10
+pandas==3.0.3
+numpy==2.5.1
+requests==2.34.2
+aiohttp==3.14.3
+beautifulsoup4==4.15.0
+ollama==0.6.2
+pydantic==2.13.4
+rapidfuzz==3.14.5
+Pillow==12.3.0
+psutil==7.2.2
+plotly==6.9.0
+reportlab==5.0.0

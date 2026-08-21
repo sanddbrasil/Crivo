@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=80,<83", "wheel>=0.46,<1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crivo-cientifico-clean-core"
+version = "18.2.0"
+description = "CRIVO 18 CLEAN CORE — auditoria científica determinística com IA externa sob demanda"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+  "pymupdf==1.28.0",
+  "pymupdf4llm==1.28.0",
+  "pymupdf-layout==1.28.0",
+  "pdfplumber==0.11.10",
+  "pandas==3.0.3",
+  "numpy==2.5.1",
+  "requests==2.34.2",
+  "aiohttp==3.14.3",
+  "beautifulsoup4==4.15.0",
+  "pydantic==2.13.4",
+  "rapidfuzz==3.14.5",
+  "Pillow==12.3.0",
+  "psutil==7.2.2",
+  "plotly==6.9.0",
+  "reportlab==5.0.0"
+]
+
+[project.optional-dependencies]
+ui = ["streamlit==1.60.0"]
+legacy-ollama = ["ollama==0.6.2"]
+ocr = ["pytesseract>=0.3.13,<0.4", "rapidocr-onnxruntime>=1.4,<2"]
+paddleocr = ["paddleocr>=3,<4", "paddlepaddle>=3,<4"]
+dev = ["pytest==9.1.1"]
+
+[project.scripts]
+crivo = "crivo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["crivo*"]
+
+[tool.setuptools.package-data]
+crivo = ["data/*.csv"]
+"crivo.reporting_guidelines" = [
+  "bases/*.json", "extensions/*/*.json", "compatibility/*.json",
+  "registry/*.json", "data/*.csv", "data/*.json"
+]
+"crivo.methodology" = ["sources_2026.json", "data/*.json", "schemas/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = ["--strict-markers", "--strict-config"]

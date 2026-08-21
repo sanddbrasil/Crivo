@@ -1,0 +1,11 @@
+﻿id,prioridade,risco,status,evidencia
+SEM-01,P0,Texto estrutural promovido a entidade,FECHADO,valid_entity_candidate + normalize guards + regression
+SEM-02,P0,Número cria identidade/merge incorreto,FECHADO,semantic-first SoF matching + identity compatibility
+SEM-03,P0,Definitividade por ausência de exclusão,FECHADO,positive validation _result_definitiveness
+SEM-04,P0,Claims ligadas a efeitos heterogêneos,FECHADO,structured signature + mixed identity quarantine
+SEM-05,P0,AI complete sem chamada requerida,FECHADO,canonical semantic escalation status in reporting
+SEM-06,P1,Relatório principal mistura provisórios,FECHADO,definitive/provisional projections separated
+SEM-07,P1,SEM error vira pipeline crash,FECHADO,semantic errors remain scientific/integrity axis
+SEM-08,P1,False definitive rate diluído pelo corpus,FECHADO,denominator = definitive predictions
+SEM-09,P1,Cache ignora privacy mode/módulos core,FECHADO,privacy-sensitive signature + expanded fingerprint
+SCI-EXT,P0,Generalização externa multi-desenho,ABERTO,requires external human gold corpus; release remains blocked without it

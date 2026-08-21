@@ -1,0 +1,48 @@
+{
+  "version": "18.2.0",
+  "build": "18.2.0-semantic-hardened-clean-core",
+  "schema": "18.2-final-scientific-contract-3",
+  "release_type": "structural_operational",
+  "scientific_release_requires_external_human_gold": true,
+  "tests": {
+    "pytest_passed": 48,
+    "verifier": "approved"
+  },
+  "omega_smoke": {
+    "decision": "blocked",
+    "scientific_results": 89,
+    "field_complete_results": 69,
+    "definitive_results": 1,
+    "structural_entity_contamination": 0,
+    "claim_statuses": {
+      "restricted": 17,
+      "supported": 0
+    },
+    "semantic_escalation_status": "required_not_run"
+  },
+  "authoritative_reports": [
+    "RELATORIO_CORRECAO_SEMANTICA_CRIVO18_2_0.md",
+    "RELATORIO_TESTES_CRIVO18_2_0.md",
+    "VERIFICACAO_FINAL_18_2_0.txt"
+  ],
+  "critical_file_sha256": {
+    "crivo/version.py": "00590b68999b086a38a5f8b6b265425a1ae8feb8b3548843959db2127a9745b7",
+    "crivo/clean_core/semantics.py": "11e92be957b30fda66541b23a6fca7801774dca40d8b57008fd5a862e9dbfa59",
+    "crivo/clean_core/status.py": "a97c8af1bf78ee027dac6ef89d4d248b95b72d0e6ff665afeb58d3ea311587d9",
+    "crivo/pipeline_v13/models.py": "47588d629ed54b36a9e0c672526defe90bc5e93bcd3aeddd73a90a94c194a9fd",
+    "crivo/pipeline_v13/reconciler.py": "56b2bfcff2be93bec47ecf27e9932bb1b34178bdc40414517dd3220065eba51d",
+    "crivo/pipeline_v13/contract.py": "7178d1a59240c5871651395882637eac320584eb091ad1dcc2bddd7f38774064",
+    "crivo/reviews/meta_analysis.py": "54d9a32fd13e8b6309e72dc786ef8f34438be35ece07b2e0357dc49fee62ae25",
+    "crivo/reporting/contract.py": "0b1f1bcee19d3fcc2a5bc02bbfc36a559ee87acccaa83a12c28cd8fe3927154e",
+    "crivo/reporting/review_model.py": "ed84a95bcb8cb8e4890c0c27361cb57cb8043331c98e366cada9f7f966a35243",
+    "crivo/reporting/bundle.py": "82a1b1760b5bce5fb31ac7a17fdd6e5d34250d447db16dd8d0a275df8d0c904c",
+    "crivo/reporting/exports.py": "669d4671af971ec9bd83ae9633e0e596a6f253b6d1896fdcb7d59bf0a5165850",
+    "crivo/reporting/printable_pdf.py": "be671e7e9e11ca9ac2fb6b5c270cd5eccf37d3f7313c3e6691a3d627e37b654c",
+    "crivo/validation/external_corpus.py": "24255548e2f87c5a17cb9aefdf1b84e72fd73d03a369cdfe213b2c142ec3650b",
+    "crivo/pdf/ocr_router.py": "ab21bbdba05b36f3b20b6878fdd13556e67a5bfdd0b08c4e6a8858035b7cd19f",
+    "tests/test_clean_core.py": "7fb0de683b7ac2d07cc580cb74345fceb4d2da84d67867a2d1acc6b6b3be76bf",
+    "verificar_crivo18.py": "591ac04a16e38bc821f91a0ef0b232dc7e20e698af66a36ad2f2b25c5342ce33",
+    "pyproject.toml": "24f0af642f7622790832fcc59ec6ec6c4ec111d98ff1030583c5cf7c58df885d"
+  },
+  "packaged_crivo_tree_sha256": "4a5d5488d7f0cbba9b574616b0309a6a4844039c04f277b3f585933911e5e6a3"
+}

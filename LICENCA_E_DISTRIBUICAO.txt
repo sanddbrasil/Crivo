@@ -1,0 +1,26 @@
+LICENÇA E DISTRIBUIÇÃO — CRIVO V13.6.0
+
+1. Este pacote foi atualizado a partir do código fornecido pelo usuário. Nenhuma licença
+   adicional para o código original do CRIVO é concedida por este arquivo. Preserve os
+   avisos, autoria e condições existentes do projeto original.
+
+2. PyMuPDF e PyMuPDF4LLM são dependências externas. Suas versões atuais são oferecidas
+   sob modelo dual, incluindo AGPL-3.0 e licença comercial. Antes de distribuir o CRIVO
+   como aplicativo fechado, serviço de rede ou produto comercial, revise as obrigações
+   aplicáveis ou obtenha licença comercial adequada.
+
+3. O modo completo instala PyMuPDF Layout 1.28.0, distribuído sob PolyForm
+   Noncommercial ou licença comercial Artifex. O instalador solicita confirmação.
+   O pacote também oferece um modo compatível sem PyMuPDF4LLM/Layout.
+
+4. Tesseract, RapidOCR, PaddleOCR, Streamlit, Ollama e demais dependências mantêm suas
+   próprias licenças. Consulte os respectivos pacotes instalados.
+
+5. Os PDFs analisados podem estar protegidos por direitos autorais e restrições técnicas.
+   O CRIVO não deve ser usado para contornar senha, criptografia, bloqueios de cópia ou
+   outras restrições. Recortes, sidecars e relatórios devem respeitar a autorização de uso
+   do documento de origem.
+
+6. A inspeção de metadados, xref, atualizações incrementais e camadas ocultas produz
+   informação técnica. Ela não constitui, isoladamente, evidência de fraude, plágio ou
+   má conduta científica.

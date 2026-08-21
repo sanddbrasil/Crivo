@@ -1,0 +1,32 @@
+................................................                         [100%]
+48 passed in 3.21s
+[OK] versão 18.2.0
+[OK] compilação Python
+[OK] nenhum símbolo global pendente no código Python
+[OK] runtime inteiro sem regras científicas do corpus de desenvolvimento
+[OK] issues estáticas atribuídas explicitamente a eixos de estado
+[OK] runtime reduzido a Automático / Offline / Avançado
+[OK] UI Clean Core padrão sem superfícies legadas opcionais
+[OK] import padrão do Clean Core não carrega Ollama/RAG/committee/journal/hardware/AI service
+[OK] schema do contrato alinhado ao schema da release
+[OK] rota automática: Gemini primário e Groq fallback técnico, sem chamada de rede
+[OK] contrato final não é reconstruído à força no reporting
+[OK] nenhum except/pass silencioso
+[OK] nenhum except Exception amplo no núcleo científico
+[INFO] handlers Exception amplos restantes somente em fronteiras/plugins opcionais: 39
+[OK] Ollama fora das dependências obrigatórias do clean core
+[OK] launchers Windows em ASCII, CRLF e sem BOM
+[OK] instalador inclui dependências de verificação [dev]
+[OK] pytest disponível para a suíte de regressão
+[OK] Favours/Favors é direção, não comparador; contraste explícito resolve
+[OK] extração de intervenção é estrutural e aceita entidades desconhecidas
+[OK] SQLite: schema atual, FK ativa, gravação atômica e payload deduplicado
+[OK] release gate externo exige cobertura e acurácia de delineamento
+[OK] processing/integrity/scientific/export permanecem independentes
+[OK] analysis_gate classifica bloqueios nos eixos corretos
+[OK] rota genérica de braço único e reporting data-driven executados end-to-end
+[OK] rota de revisão sistemática e StageTrace executados end-to-end
+[OK] testes CRIVO 18
+
+CRIVO 18.2 SEMANTIC HARDENED CLEAN CORE: VERIFICAÇÃO ESTRUTURAL/OPERACIONAL APROVADA
+RELEASE CIENTÍFICO: depende de corpus externo humano conforme external_corpus.release_gate().
